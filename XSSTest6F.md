@@ -1,0 +1,1 @@
+<select><option><img src=x onerror=alert(1)></option></select>

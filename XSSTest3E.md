@@ -1,0 +1,1 @@
+<img src="valid.png" onerror="alert(1)">

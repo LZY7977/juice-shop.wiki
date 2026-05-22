@@ -1,0 +1,1 @@
+<svg><use xlink:href="data:image/svg+xml;base64,PHN2ZyBpZD0ieCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+PGltYWdlIGhyZWY9IjEiIG9uZXJyb3I9ImFsZXJ0KDEpIiAvPjwvc3ZnPg==#x" />

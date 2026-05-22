@@ -1,1 +1,0 @@
-<custom-element onload="alert(1)">test</custom-element>

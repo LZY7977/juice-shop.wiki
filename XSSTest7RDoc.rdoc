@@ -1,5 +1,0 @@
-= Heading
-
-<script>alert(1)</script>
-
-Paragraph with <img src=x onerror=alert(1)>

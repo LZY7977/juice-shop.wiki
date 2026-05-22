@@ -1,1 +1,0 @@
-<a href="data:text/html,<script>alert(1)</script>" download>click</a>

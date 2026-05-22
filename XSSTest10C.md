@@ -1,1 +1,0 @@
-<details open id=x><summary>test</summary></details><img src=x onerror=eval(document.getElementById("x").innerText)>

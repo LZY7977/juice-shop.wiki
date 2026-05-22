@@ -1,1 +1,0 @@
-<div style="background:url(javascript:alert(1))">test</div>

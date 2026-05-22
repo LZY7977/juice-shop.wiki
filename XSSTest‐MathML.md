@@ -1,1 +1,0 @@
-<math><mtext><table><mglyph><style><!--</style><img src=x onerror=alert(1)>

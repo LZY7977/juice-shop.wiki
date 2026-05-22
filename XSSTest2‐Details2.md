@@ -1,1 +1,0 @@
-<details open ontoggle="alert(1)"><summary>X</summary>content</details>

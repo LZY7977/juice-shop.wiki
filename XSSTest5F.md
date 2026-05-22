@@ -1,1 +1,0 @@
-<img src="x" alt="-->" onerror="alert(1)" foo="<!--">

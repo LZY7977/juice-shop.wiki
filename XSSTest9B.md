@@ -1,1 +1,0 @@
-[Click](j&#97;vascript:alert(1))

@@ -1,1 +1,0 @@
-[Click](http://x "onmouseover=alert(1) foo=")

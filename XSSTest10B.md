@@ -1,1 +1,0 @@
-<form><button formaction="javascript:alert(1)">Click</button></form>

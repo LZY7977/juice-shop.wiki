@@ -1,1 +1,0 @@
-<svg><style><img src=x onerror=alert(1)//></style></svg>

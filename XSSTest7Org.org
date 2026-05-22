@@ -1,5 +1,0 @@
-#+HTML: <script>alert(1)</script>
-
-* Heading
-
-Content <img src=x onerror=alert(1)>

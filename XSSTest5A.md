@@ -1,1 +1,0 @@
-<details open ontoggle=alert(1)><summary>Click</summary>test</details>

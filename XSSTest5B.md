@@ -1,0 +1,1 @@
+<img src="x" onerror&#x3D;"alert(1)">

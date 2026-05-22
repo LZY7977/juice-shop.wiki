@@ -1,0 +1,1 @@
+<math><mtext><img src=x onerror=alert(1)></mtext></math>

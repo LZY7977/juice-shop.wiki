@@ -1,0 +1,2 @@
+- [ ] <img src=x onerror=alert(1)> task
+- [x] normal task

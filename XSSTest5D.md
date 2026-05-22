@@ -1,0 +1,1 @@
+<a href="javascript&#58;alert(1)">click</a>

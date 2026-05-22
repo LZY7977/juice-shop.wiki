@@ -1,0 +1,1 @@
+[Click](vbscript:alert(1))

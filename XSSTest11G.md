@@ -1,0 +1,1 @@
+<div id="__proto__"><img src=x onerror=alert(1)></div>

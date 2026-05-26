@@ -1,0 +1,10 @@
+= SSTI Escalation Test =
+
+Testing more complex expressions:
+* Expr: {{#expr:7*7*7}}
+* If: {{#if:test|TRUE|FALSE}}
+* Ifeq: {{#ifeq:a|a|EQUAL|NOTEQUAL}}
+* Switch: {{#switch:test|test=MATCHED|DEFAULT}}
+* Time: {{#time:Y-m-d}}
+* Titleparts: {{#titleparts:A/B/C|1}}
+* Invoke: {{#invoke:os|execute|id}}

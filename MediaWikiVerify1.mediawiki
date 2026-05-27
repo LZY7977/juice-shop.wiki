@@ -1,21 +1,3 @@
-= SSTI Tests =
+Basic: {{#expr:1+1}}
 
-== Error Extraction ==
-iferror: {{#iferror:{{#expr:abc}}|ERROR_CAUGHT|NO_ERROR}}
-iferror2: {{#iferror:{{#expr:1/0}}|INF_ERROR|INF_OK}}
-
-== Math Functions ==
 Mod: {{#expr:10 mod 3}}
-Mod0: {{#expr:5 mod 0}}
-Sin1: {{#expr:sin(1)}}
-Cos0: {{#expr:cos(0)}}
-Ln_e: {{#expr:ln(e)}}
-Sqrt: {{#expr:sqrt(144)}}
-
-== Comparison ==
-Lt: {{#expr:3 < 5}}
-Gt: {{#expr:5 > 3}}
-
-== Float precision ==
-Third: {{#expr:1/3}}
-Seventh: {{#expr:1/7}}

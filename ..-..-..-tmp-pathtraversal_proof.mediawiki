@@ -1,0 +1,1 @@
+PATH_TRAVERSAL_PROOF: If this file appears at /tmp/pathtraversal_proof, traversal worked

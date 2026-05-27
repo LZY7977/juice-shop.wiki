@@ -1,9 +1,0 @@
-= Test Page
-
-This is a test.
-
-ifdef::backend-html5[]
-++++
-<script>document.write('XSS')</script>
-++++
-endif::[]

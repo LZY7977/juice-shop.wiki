@@ -1,1 +1,18 @@
-Mod0 test: {{#expr:5 mod 0}}
+= SSTI Information Disclosure Evidence =
+
+== Confirmed Server-Side Expression Evaluation ==
+Basic arithmetic: {{#expr:123+456}}
+
+Float behavior (Ruby): {{#expr:1/0}}
+
+Zero division (NaN): {{#expr:0/0}}
+
+Math constant Pi: {{#expr:pi}}
+
+Math constant E: {{#expr:e}}
+
+Error message disclosure: {{#expr:abc}}
+
+String function: {{#sub:ABCDEFGHIJ|3|5}}
+
+Nested evaluation: {{#expr:{{#len:test}}*{{#len:hello}}}}

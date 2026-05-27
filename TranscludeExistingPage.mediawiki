@@ -1,0 +1,14 @@
+== Transclusion of Existing Page ==
+
+Attempting to transclude Home page:
+{{:Home}}
+
+Attempting with template syntax:
+{{Home}}
+
+Attempting with include tag:
+<nowiki>not this</nowiki>
+
+{{#include:Home}}
+
+{{Special:Export/Home}}

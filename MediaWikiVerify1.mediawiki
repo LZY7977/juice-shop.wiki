@@ -1,5 +1,28 @@
-Division by zero: {{#expr:1/0}}
+= Error-Based SSTI Information Disclosure =
 
-Normal: {{#expr:2+2}}
+== Division Tests ==
+1/0: {{#expr:1/0}}
+0/0: {{#expr:0/0}}
+-1/0: {{#expr:-1/0}}
 
-Nested: {{#ifeq:{{#expr:1/0}}|error|GOT_ERROR|NO_ERROR}}
+== Overflow Tests ==
+Large: {{#expr:9999999999999999999999999999*9999999999999999999999999999}}
+Exp: {{#expr:2^1024}}
+NegExp: {{#expr:2^-1024}}
+
+== String Boundary Tests ==
+Sub extreme pos: {{#sub:ABCDEF|99999|1}}
+Sub extreme neg: {{#sub:ABCDEF|-99999|1}}
+Sub zero len: {{#sub:ABCDEF|0|0}}
+Len empty: {{#len:}}
+
+== Nested Depth Test ==
+Nest3: {{#expr:{{#expr:{{#expr:1+1}}+1}}+1}}
+
+== Type Coercion ==
+Expr string: {{#expr:abc}}
+Expr empty: {{#expr:}}
+
+== Math Constants ==
+Pi: {{#expr:pi}}
+E: {{#expr:e}}

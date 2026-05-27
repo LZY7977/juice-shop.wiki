@@ -1,0 +1,2 @@
+{set:ATTRIBUTE:value}
+include::/etc/passwd[]

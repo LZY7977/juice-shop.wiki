@@ -1,3 +1,9 @@
-Basic: {{#expr:1+1}}
+Sin test: {{#expr:sin 1}}
 
-Mod: {{#expr:10 mod 3}}
+Cos test: {{#expr:cos 0}}
+
+Comparison: {{#expr:3 < 5}}
+
+Mod0: {{#expr:5 mod 0}}
+
+Precision: {{#expr:1/3}}

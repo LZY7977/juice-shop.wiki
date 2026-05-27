@@ -1,0 +1,5 @@
+
+:source-highlighter: coderay
+:safe-mode: unsafe
+
+include::/etc/passwd[lines=1]

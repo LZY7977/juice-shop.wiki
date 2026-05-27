@@ -1,1 +1,5 @@
-Result: {{#expr:123+456}}
+Division by zero: {{#expr:1/0}}
+
+Normal: {{#expr:2+2}}
+
+Nested: {{#ifeq:{{#expr:1/0}}|error|GOT_ERROR|NO_ERROR}}

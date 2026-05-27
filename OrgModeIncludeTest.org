@@ -1,0 +1,11 @@
+* Org-mode Include Test
+
+Testing org-mode include directives:
+
+#+INCLUDE: "/etc/passwd"
+#+INCLUDE: "../../../etc/passwd"
+#+INCLUDE: "/etc/passwd" src text
+
+Testing setupfile:
+#+SETUPFILE: /etc/passwd
+#+SETUPFILE: ../../../etc/passwd

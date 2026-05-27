@@ -1,1 +1,0 @@
-{{#replace:Hello World|World|INJECTED}}

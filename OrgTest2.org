@@ -1,0 +1,7 @@
+* Test Org Code Execution
+
+#+BEGIN_SRC ruby :results output
+system("id")
+#+END_SRC
+
+Normal text.

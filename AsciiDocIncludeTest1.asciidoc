@@ -1,0 +1,11 @@
+= AsciiDoc Include Test
+
+Testing includes:
+
+include::/etc/passwd[]
+
+include::../../../etc/passwd[]
+
+include::Home.mediawiki[]
+
+include::PathTraversalTest1.mediawiki[]

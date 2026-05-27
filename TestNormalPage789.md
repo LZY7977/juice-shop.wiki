@@ -1,1 +1,0 @@
-Normal test content for command injection testing

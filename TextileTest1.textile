@@ -1,5 +1,0 @@
-h1. Test Textile Page
-
-notextile. <script>alert('XSS')</script>
-
-Normal text here.

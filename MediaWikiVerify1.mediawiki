@@ -1,29 +1,21 @@
-= Deep SSTI Tests =
+= SSTI Tests =
 
-== Error Content Extraction ==
-iferror direct: {{#iferror:{{#expr:abc}}|ERROR_CAUGHT|NO_ERROR}}
-iferror infinity: {{#iferror:{{#expr:1/0}}|INF_IS_ERROR|INF_NOT_ERROR}}
+== Error Extraction ==
+iferror: {{#iferror:{{#expr:abc}}|ERROR_CAUGHT|NO_ERROR}}
+iferror2: {{#iferror:{{#expr:1/0}}|INF_ERROR|INF_OK}}
 
-== Deep Nesting (20 levels) ==
-Deep: {{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:1+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}
-
-== Modulo zero ==
+== Math Functions ==
+Mod: {{#expr:10 mod 3}}
 Mod0: {{#expr:5 mod 0}}
-
-== Float edge cases ==
-VerySmall: {{#expr:0.000000000000001}}
-Negative: {{#expr:-0.0}}
-
-== Multi-operator ==
-Mixed: {{#expr:2*3+4/2-1}}
-Parens: {{#expr:(2+3)*(4-1)}}
-
-== Trigonometry ==
-Sin: {{#expr:sin(1)}}
-Cos: {{#expr:cos(0)}}
-Tan: {{#expr:tan(pi/4)}}
-
-== Log/Exp ==
-Ln: {{#expr:ln(e)}}
-Exp: {{#expr:exp(1)}}
+Sin1: {{#expr:sin(1)}}
+Cos0: {{#expr:cos(0)}}
+Ln_e: {{#expr:ln(e)}}
 Sqrt: {{#expr:sqrt(144)}}
+
+== Comparison ==
+Lt: {{#expr:3 < 5}}
+Gt: {{#expr:5 > 3}}
+
+== Float precision ==
+Third: {{#expr:1/3}}
+Seventh: {{#expr:1/7}}

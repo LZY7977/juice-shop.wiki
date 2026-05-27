@@ -1,5 +1,1 @@
-Sin: {{#expr:sin 1}}
-
-Mod0: {{#expr:5 mod 0}}
-
-Third: {{#expr:1/3}}
+Mod0 test: {{#expr:5 mod 0}}

@@ -1,7 +1,0 @@
-= SSTI MediaWiki Test =
-
-Testing expressions:
-* {{7*7}}
-* {{PAGENAME}}
-* {{CURRENTTIME}}
-* {{#expr:7*7}}

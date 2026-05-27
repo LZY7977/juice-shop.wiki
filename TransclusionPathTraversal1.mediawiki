@@ -1,0 +1,13 @@
+== Transclusion Test ==
+
+Testing transclusion with path traversal:
+
+{{:../../../etc/passwd}}
+
+{{:../../../../etc/passwd}}
+
+{{:../../../.git/config}}
+
+{{:../config/database.yml}}
+
+End of test.

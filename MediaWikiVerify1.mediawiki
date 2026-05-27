@@ -1,28 +1,29 @@
-= Error-Based SSTI Information Disclosure =
+= Deep SSTI Tests =
 
-== Division Tests ==
-1/0: {{#expr:1/0}}
-0/0: {{#expr:0/0}}
--1/0: {{#expr:-1/0}}
+== Error Content Extraction ==
+iferror direct: {{#iferror:{{#expr:abc}}|ERROR_CAUGHT|NO_ERROR}}
+iferror infinity: {{#iferror:{{#expr:1/0}}|INF_IS_ERROR|INF_NOT_ERROR}}
 
-== Overflow Tests ==
-Large: {{#expr:9999999999999999999999999999*9999999999999999999999999999}}
-Exp: {{#expr:2^1024}}
-NegExp: {{#expr:2^-1024}}
+== Deep Nesting (20 levels) ==
+Deep: {{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:{{#expr:1+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}+1}}
 
-== String Boundary Tests ==
-Sub extreme pos: {{#sub:ABCDEF|99999|1}}
-Sub extreme neg: {{#sub:ABCDEF|-99999|1}}
-Sub zero len: {{#sub:ABCDEF|0|0}}
-Len empty: {{#len:}}
+== Modulo zero ==
+Mod0: {{#expr:5 mod 0}}
 
-== Nested Depth Test ==
-Nest3: {{#expr:{{#expr:{{#expr:1+1}}+1}}+1}}
+== Float edge cases ==
+VerySmall: {{#expr:0.000000000000001}}
+Negative: {{#expr:-0.0}}
 
-== Type Coercion ==
-Expr string: {{#expr:abc}}
-Expr empty: {{#expr:}}
+== Multi-operator ==
+Mixed: {{#expr:2*3+4/2-1}}
+Parens: {{#expr:(2+3)*(4-1)}}
 
-== Math Constants ==
-Pi: {{#expr:pi}}
-E: {{#expr:e}}
+== Trigonometry ==
+Sin: {{#expr:sin(1)}}
+Cos: {{#expr:cos(0)}}
+Tan: {{#expr:tan(pi/4)}}
+
+== Log/Exp ==
+Ln: {{#expr:ln(e)}}
+Exp: {{#expr:exp(1)}}
+Sqrt: {{#expr:sqrt(144)}}

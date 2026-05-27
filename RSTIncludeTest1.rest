@@ -1,0 +1,11 @@
+Path Traversal Test with RST
+=============================
+
+.. include:: /etc/passwd
+
+.. include:: ../../../etc/passwd
+
+.. raw:: html
+   :file: /etc/passwd
+
+.. literalinclude:: /etc/passwd

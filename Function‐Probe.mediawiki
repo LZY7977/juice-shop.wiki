@@ -1,0 +1,10 @@
+= Function Probe =
+
+* switch1: {{#switch: red | red = FOUND_RED | blue = FOUND_BLUE | DEFAULT}}
+* titleparts: {{#titleparts: Talk:Foo/Bar/Baz | 1}}
+* len: {{#len: hello world}}
+* pos: {{#pos: hello world | world}}
+* replace: {{#replace: hello | ello | appy}}
+* explode: {{#explode: a-b-c-d | - | 2}}
+
+Marker: FUNC_PROBE_999

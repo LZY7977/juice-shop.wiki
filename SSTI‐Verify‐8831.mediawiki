@@ -1,0 +1,8 @@
+= SSTI Verification =
+
+* expr_test: {{#expr: 13*17}}
+* if_test: {{#if: something | CONDITION_TRUE | CONDITION_FALSE}}
+* ifeq_test: {{#ifeq: xyz | xyz | STRINGS_MATCH | STRINGS_DIFFER}}
+* expr_complex: {{#expr: (2+3)*10}}
+
+Marker: VERIFY_SSTI_8831

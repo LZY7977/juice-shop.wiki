@@ -1,3 +1,5 @@
-Welcome to the juice-shop wiki!
+# Test Page
 
-![test image](http://PEN-SYJR-2619-6397.dns.collabb-reg2.devops.aws.dev/ssrf-test.png)
+<img src="http://PEN-SYJR-2619-6397.dns.collabb-reg2.devops.aws.dev/img1.png">
+
+![image](http://PEN-SYJR-2619-6397.dns.collabb-reg2.devops.aws.dev/test.png)

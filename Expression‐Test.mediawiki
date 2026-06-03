@@ -1,0 +1,12 @@
+= Expression Test =
+
+* expr1: {{#expr: 7*7}}
+* expr2: {{#expr: 2+3}}
+* expr3: {{#expr: 100/4}}
+* if1: {{#if: test | TRUE_BRANCH | FALSE_BRANCH}}
+* ifeq1: {{#ifeq: hello | hello | MATCHED | NOMATCH}}
+* switch: {{#switch: color | red = RED | blue = BLUE | GREEN}}
+* padleft: {{padleft:7|3|0}}
+* urlencode: {{urlencode:hello world}}
+
+Marker: EXPR_TEST_555

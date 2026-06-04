@@ -1,7 +1,0 @@
-= Minimal Test =
-
-* expr: {{#expr: 7*7}}
-* if: {{#if: test | yes | no}}
-* ifeq: {{#ifeq: a | a | equal | not equal}}
-
-Marker: MINIMAL_TEST_888

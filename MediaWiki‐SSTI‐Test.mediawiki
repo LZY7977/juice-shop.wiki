@@ -1,8 +1,0 @@
-= SSTI MediaWiki Test =
-
-Template test: {{7*7}}
-ERB test: <%= 7*7 %>
-Dollar test: ${7*7}
-Liquid: {{ 7 | plus: 7 }}
-
-Marker: MEDIAWIKI_SSTI_TEST_789

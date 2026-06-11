@@ -1,0 +1,15 @@
+== Escalation Tests ==
+
+tag_script: {{#tag:script|alert(1)}}
+tag_iframe: {{#tag:iframe|src=javascript:alert(1)}}
+tag_img: {{#tag:img|src=x onerror=alert(1)}}
+tag_style: {{#tag:style|body{display:none}}}
+tag_object: {{#tag:object|data=javascript:alert(1)}}
+
+== Info Disclosure ==
+expr_env: {{#expr: 1+1}}
+padleft: {{padleft:test|10|x}}
+padright: {{padright:test|10|y}}
+formatnum: {{formatnum:123456789}}
+time: {{#time: Y-m-d H:i:s}}
+titleparts: {{#titleparts: /path/to/page|1|2}}

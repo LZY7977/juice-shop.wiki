@@ -1,0 +1,35 @@
+= SSTI Escape Test =
+
+== Standard MediaWiki Expressions ==
+Expr: {{#expr: 7 * 7}}
+If: {{#if: true | yes | no}}
+
+== Server Variable Access Attempts ==
+Server: {{SERVER}}
+ServerName: {{SERVERNAME}}
+ScriptPath: {{SCRIPTPATH}}
+FullUrl: {{fullurl:Main_Page}}
+LocalUrl: {{localurl:Main_Page}}
+Namespace: {{NAMESPACE}}
+PageName: {{PAGENAME}}
+FullPageName: {{FULLPAGENAME}}
+SiteName: {{SITENAME}}
+ContentLanguage: {{CONTENTLANGUAGE}}
+CurrentTimestamp: {{CURRENTTIMESTAMP}}
+CurrentYear: {{CURRENTYEAR}}
+RevisionID: {{REVISIONID}}
+
+== Template Inclusion Attempts ==
+Include: {{:Main_Page}}
+Subst: {{subst:PAGENAME}}
+MSGnw: {{msgnw:Main_Page}}
+Raw: {{raw:Main_Page}}
+Int: {{int:edit}}
+
+== Extension/Module Escape Attempts ==
+Invoke: {{#invoke:os|execute|id}}
+Special: {{Special:Version}}
+Extension: {{#extension:}}
+Tag: {{#tag:pre|test}}
+
+LITERAL_END_MARKER

@@ -1,0 +1,36 @@
+= Advanced SSTI Test =
+
+== Mathematical Expressions ==
+Basic: {{#expr: 2 + 2}}
+
+Division: {{#expr: 100 / 3}}
+
+Power: {{#expr: 2 ^ 10}}
+
+== String Operations ==
+Length: {{#expr: 1 + 1}}
+
+Pad: {{padleft:7|3|0}}
+
+== Conditionals ==
+If empty: {{#if: | empty | not empty}}
+
+If equal: {{#ifeq: hello | hello | match | no match}}
+
+Switch: {{#switch: test | test = matched! | other = nope}}
+
+== Variables ==
+Server: {{SERVER}}
+
+Server name: {{SERVERNAME}}
+
+Script path: {{SCRIPTPATH}}
+
+Current timestamp: {{CURRENTTIMESTAMP}}
+
+Full page name: {{FULLPAGENAME}}
+
+== Potentially Dangerous ==
+Invoke: {{#invoke:os|execute|id}}
+
+Tag: {{#tag:nowiki|test content}}

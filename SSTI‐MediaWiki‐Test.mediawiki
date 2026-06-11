@@ -1,0 +1,14 @@
+= SSTI MediaWiki Test =
+
+Testing MediaWiki template syntax:
+
+{{#expr: 91919 * 91919}}
+
+{{CURRENTYEAR}}
+
+{{PAGENAME}}
+
+{{#if: true | yes | no}}
+
+{{7*7}}
+

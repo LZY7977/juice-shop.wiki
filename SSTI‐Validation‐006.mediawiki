@@ -1,7 +1,0 @@
-= Validation Test =
-
-Result1: {{#expr: 31337 * 2}}
-
-Result2: {{SERVERNAME}}
-
-Result3: {{uc:test_lowercase_to_uppercase}}

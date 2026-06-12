@@ -1,7 +1,0 @@
-= SSTI Validation Test =
-
-Expression test: {{#expr: 91919 * 91919}}
-
-Simple math: {{#expr: 2 + 2}}
-
-Literal marker: LITERAL_MARKER_12345

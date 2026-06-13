@@ -1,0 +1,9 @@
+= Creole Test =
+
+{{7*191}} and ${7*191}
+
+<<nowiki>>
+{{7*191}}
+<</nowiki>>
+
+Marker: CREOLEUNIQ7291

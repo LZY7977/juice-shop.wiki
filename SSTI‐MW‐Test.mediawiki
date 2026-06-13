@@ -1,0 +1,7 @@
+= SSTI MediaWiki Test =
+
+Math: {{7*7}}
+
+Dollar: ${7*7}
+
+Unique: SSTIMWIKI7391

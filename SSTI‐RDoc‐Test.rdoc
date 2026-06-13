@@ -1,0 +1,13 @@
+= RDoc SSTI Test
+
+Testing template injection in RDoc format:
+
+{{7*191}}
+
+${7*191}
+
+%w[id].map { |cmd| system(cmd) }
+
+<%= 7*191 %>
+
+Marker: RDOCUNIQ9371

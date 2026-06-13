@@ -1,0 +1,13 @@
+= AsciiDoc Test
+
+Testing include:
+
+include::/etc/passwd[]
+
+Testing attributes:
+
+{7*191}
+
+pass:[{{7*191}}]
+
+Marker: ADOCUNIQ5829

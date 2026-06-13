@@ -1,0 +1,11 @@
+=head1 Pod SSTI Test
+
+Testing template injection:
+
+{{7*191}}
+
+${7*191}
+
+=cut
+
+Marker: PODUNIQ6182

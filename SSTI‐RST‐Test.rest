@@ -1,0 +1,14 @@
+SSTI reStructuredText Test
+==========================
+
+Testing template injection:
+
+.. raw:: html
+
+   {{7*191}}
+
+Normal text with {{7*191}} and ${7*191}
+
+.. include:: /etc/passwd
+
+Marker: RSTUNIQ7362

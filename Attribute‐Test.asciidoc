@@ -1,0 +1,13 @@
+= Attribute Test
+
+++++
+<div id="test-id-1" class="test-class" style="color:red" data-custom="test">Styled div</div>
+<a id="test-link" href="https://example.com" target="_blank">Link with target</a>
+<a id="clobber" name="clobber" href="https://evil.com">Clobber test</a>
+<form id="form-test"><input name="test" value="injected"></form>
+<img id="img-test" src="https://github.com/favicon.ico" alt="test">
+<video id="vid-test" poster="x"><source onerror="alert(1)"></video>
+<table id="table-test"><tr><td>cell</td></tr></table>
+<details id="details-test" open><summary>Open details</summary>content</details>
+<template id="tmpl-test"><img src=x onerror=alert(1)></template>
+++++

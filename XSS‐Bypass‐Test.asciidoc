@@ -1,0 +1,16 @@
+= XSS Test 2
+
+++++
+<a href="javascript:alert(1)">click me1</a>
+<a href="data:text/html,<script>alert(1)</script>">click me2</a>
+<svg><use href="data:image/svg+xml,<svg id='x' xmlns='http://www.w3.org/2000/svg'><script>alert(1)</script></svg>#x"></use></svg>
+<math><mtext><table><mglyph><style><!--</style><img title="--><img src=x onerror=alert(1)>">
+<div id="x" style="animation-name:x" onanimationstart="alert(1)">test</div>
+<iframe srcdoc="<script>alert(1)</script>">
+<object data="javascript:alert(1)">
+<embed src="javascript:alert(1)">
+<form action="javascript:alert(1)"><button>submit</button></form>
+<base href="javascript:/a/-alert(1)//">
+<svg><animate attributeName=href values=javascript:alert(1) /><a id=xss><text x=20 y=20>XSS</text></a>
+<svg><a xlink:href="javascript:alert(1)"><text x="20" y="20">XSS</text></a></svg>
+++++
